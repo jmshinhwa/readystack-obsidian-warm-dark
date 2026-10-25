@@ -1,5 +1,7 @@
 # ReadyStack Warm Dark
 
+Made by [ReadyStack](https://getreadystack.com/?ref=gh_obswarm) · free calculators and templates at getreadystack.com
+
 Warm, low-glare dark. Amber on paper-dark; comments recede, keywords lead.
 
 ## Install
